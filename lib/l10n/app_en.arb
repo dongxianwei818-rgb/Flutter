@@ -1,0 +1,14 @@
+{
+  "helloWorld": "Hello World! english",
+  "@helloWorld": {
+    "description": "The conventional newborn programmer greeting"
+  },
+  "test": "Hello World test! english",
+  "@test": {
+    "description": "The conventional newborn programmer greeting test"
+  },
+  "test2": "Hello World test2! english",
+  "@test2": {
+    "description": "The conventional newborn programmer greeting test2"
+  }
+}
