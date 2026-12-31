@@ -31,11 +31,11 @@ jobs:
         run: pod install --repo-update
 
       - name: Build IPA
-        run: flutter build ipa --release
+        run: flutter build ipa --release --no-codesign
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ios-ipa
-          path: build/ios/ipa/*.ipa
+          name: ios-archive
+          path: build/ios/archive/Runner.xcarchive
           if-no-files-found: error
